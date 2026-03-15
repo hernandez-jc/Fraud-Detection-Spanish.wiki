@@ -7,7 +7,6 @@
 - [🌍 Dialects]
 - [📊 Features]
 - [🚀 Production]
-- [🚀 Production]
 - [💼 Business]
 
 ## 🎯 Key Metrics
