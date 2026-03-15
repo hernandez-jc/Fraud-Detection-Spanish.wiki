@@ -1,5 +1,5 @@
 ---
-© 2026 Juan Carlos Hernandez | Computational Linguist
+© 2026 Juan Carlos Hernandez | Computational Linguistics
 ---
 
 # 💼 Business Case
@@ -40,4 +40,4 @@ Deployment cost: $400K → 15-day payback
 ## **Navigation**
 [🏠 Home](/wiki/Home) | [🔬 ML Quality](/wiki/ML-Quality) | [🌍 Dialects](/wiki/Regional-Dialects) | [📊 Features](/wiki/ML-Features) | [🚀 Production](/wiki/Production-Ready) | **💼 Business**
 
-**Computational Linguist → Fraud detection specialist. Ready for your team.**
+**Computational Linguistics  → Fraud detection specialist. Ready for your team.**
