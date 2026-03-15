@@ -1,6 +1,6 @@
 Welcome to the Fraud-Detection-Spanish wiki!
 ---
-© 2026 Juan Carlos Hernandez | Computational Linguist
+© 2026 Juan Carlos Hernandez | Computational Linguististics
 ---
 
 # Fraud-Detection-Spanish 🚨
