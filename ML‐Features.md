@@ -1,5 +1,5 @@
 ---
-© 2026 Juan Carlos Hernandez | Computational Linguist
+© 2026 Juan Carlos Hernandez | Computational Linguistics 
 ---
 
 # 📊 ML Features (12 Production Columns)
@@ -35,8 +35,11 @@
 ✅ Regional stratification (4 countries)
 
 ## **Model Targets**
+
 BERTspa: urgency_level (MAE: 0.18) + sentiment (F1: 92%)
+
 XGBoost: scam_type (91% accuracy)
+
 Ensemble: 94% overall F1 expected
 
 
