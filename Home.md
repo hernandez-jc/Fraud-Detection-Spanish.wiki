@@ -1,10 +1,10 @@
 Welcome to the Fraud-Detection-Spanish wiki!
 ---
-© 2026 Juan Carlos Hernandez | Computational Linguististics
+© 2026 Juan Carlos Hernandez | Computational Linguistics 
 ---
 
 # Fraud-Detection-Spanish 🚨
-**10K Spanish scam urgency phrases (8 countries) → Production ML training**
+**10K Spanish scam urgency phrases (4 countries) → Production ML training**
 
 [![10K Phrases](https://img.shields.io/badge/10K%20Phrases-8%20Countries-F4A261?style=for-the-badge&logo=python)](https://github.com/hernandez-jc/Fraud-Detection-Spanish)
 [![97.8%25ML%20Ready](https://img.shields.io/badge/97.8%25ML%20Ready-0%25Noise-00D4AA?style=for-the-badge&logo=tensorflow)](https://github.com/hernandez-jc/Fraud-Detection-Spanish/wiki/ML-Quality)
